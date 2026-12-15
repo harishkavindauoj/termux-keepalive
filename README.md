@@ -8,10 +8,12 @@ lightweight HTTP HEAD request at a fixed interval. No ads, no tracking.
 2. Settings > Apps > Termux > Battery > Unrestricted.
 3. In Termux:
 
-    apt update && apt full-upgrade -y
-    curl -O https://raw.githubusercontent.com/USERNAME/termux-keepalive/main/keepalive.sh
-    chmod +x keepalive.sh
-    ./keepalive.sh
+```
+apt update && apt full-upgrade -y
+curl -O https://raw.githubusercontent.com/harishkavindauoj/termux-keepalive/main/keepalive.sh
+chmod +x keepalive.sh
+./keepalive.sh
+```
 
 ## Options
     ./keepalive.sh 5                      # ping every 5s
@@ -26,4 +28,4 @@ depends on curl to test mirrors).
 
 ## Limits
 Fixes idle-timeout drops only. It will not improve weak signal or
-network congestion.# termux-keepalive
+network congestion.
