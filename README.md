@@ -16,7 +16,7 @@ apt update && apt full-upgrade -y
 4. Then download and start the script:
 
 ```
-curl -O https://raw.githubusercontent.com/harishkavindauoj/termux-keepalive/main/keepalive.sh && chmod +x keepalive.sh && ./keepalive.sh
+curl -fsSLO https://raw.githubusercontent.com/harishkavindauoj/termux-keepalive/main/keepalive.sh && chmod +x keepalive.sh && ./keepalive.sh
 ```
 
 You should see an `ok` line every 10 seconds.
